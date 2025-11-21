@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import Image from 'next/image'
 
 const navLinks = [
   { name: 'Story', href: '#story' },
@@ -31,7 +32,19 @@ export default function Navbar() {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-6`}
     >
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-end">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <a href="#" className="flex items-center">
+            <Image
+              src="/images/logo-fika.png"
+              alt="Fika di Roma"
+              width={120}
+              height={60}
+              className="h-12 w-auto object-contain"
+              priority
+            />
+          </a>
+
           {/* Menu Button - Always visible */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}

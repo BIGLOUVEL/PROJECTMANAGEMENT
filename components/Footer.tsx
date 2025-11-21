@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 
 export default function Footer() {
   return (
@@ -14,15 +15,13 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-terracotta rounded-full flex items-center justify-center">
-                <svg className="w-7 h-7 text-cream" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M2,21H20V19H2M20,8H18V5H20M20,3H4V13A4,4 0 0,0 8,17H14A4,4 0 0,0 18,13V10H20A2,2 0 0,0 22,8V5C22,3.89 21.1,3 20,3Z"/>
-                </svg>
-              </div>
-              <div>
-                <div className="font-serif text-2xl">Italian Fika</div>
-                <div className="text-xs uppercase tracking-wider text-white/70">Stockholm</div>
-              </div>
+              <Image
+                src="/images/logo-fika.png"
+                alt="Fika di Roma"
+                width={100}
+                height={50}
+                className="h-16 w-auto object-contain brightness-0 invert"
+              />
             </div>
             <p className="text-white/80 text-sm leading-relaxed">
               A fusion of Italian espresso culture and Swedish fika tradition.
